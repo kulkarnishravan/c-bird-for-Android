@@ -1,0 +1,6 @@
+{
+  "name": "C-bird",
+  "description": "C-bird is a native Android file manager with a light blue and white theme, dark mode toggle, copy/cut/paste, folder navigation, and drag-and-drop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
